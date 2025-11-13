@@ -1,0 +1,27 @@
+curriculum:
+  - name: basic_tagging
+    completion_criteria:
+      measure: reward
+      behavior: DirectionalAgent
+      signal_smoothing: true
+      min_lesson_length: 100
+      threshold: 0.2
+    value:
+      spawn_area_size: 0.5
+      max_episode_length: 500
+
+  - name: medium_complexity
+    completion_criteria:
+      measure: reward
+      behavior: DirectionalAgent
+      signal_smoothing: true
+      min_lesson_length: 100
+      threshold: 0.4
+    value:
+      spawn_area_size: 0.8
+      max_episode_length: 750
+
+  - name: full_complexity
+    value:
+      spawn_area_size: 1.0
+      max_episode_length: 1000 

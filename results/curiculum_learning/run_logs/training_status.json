@@ -1,0 +1,66 @@
+{
+    "DirectionalAgent": {
+        "elo": 691.4826103563115,
+        "checkpoints": [
+            {
+                "steps": 1148908,
+                "file_path": "results\\curiculum_learning\\DirectionalAgent\\DirectionalAgent-1148908.onnx",
+                "reward": -0.07019867499669392,
+                "creation_time": 1749385768.3817546,
+                "auxillary_file_paths": [
+                    "results\\curiculum_learning\\DirectionalAgent\\DirectionalAgent-1148908.pt"
+                ]
+            },
+            {
+                "steps": 1154523,
+                "file_path": "results\\curiculum_learning\\DirectionalAgent\\DirectionalAgent-1154523.onnx",
+                "reward": -0.7511286397930235,
+                "creation_time": 1749385917.399754,
+                "auxillary_file_paths": [
+                    "results\\curiculum_learning\\DirectionalAgent\\DirectionalAgent-1154523.pt"
+                ]
+            },
+            {
+                "steps": 1499941,
+                "file_path": "results\\curiculum_learning\\DirectionalAgent\\DirectionalAgent-1499941.onnx",
+                "reward": -0.507242571717749,
+                "creation_time": 1749387270.9962943,
+                "auxillary_file_paths": [
+                    "results\\curiculum_learning\\DirectionalAgent\\DirectionalAgent-1499941.pt"
+                ]
+            },
+            {
+                "steps": 1554764,
+                "file_path": "results\\curiculum_learning\\DirectionalAgent\\DirectionalAgent-1554764.onnx",
+                "reward": null,
+                "creation_time": 1749387474.8664284,
+                "auxillary_file_paths": [
+                    "results\\curiculum_learning\\DirectionalAgent\\DirectionalAgent-1554764.pt"
+                ]
+            },
+            {
+                "steps": 1905151,
+                "file_path": "results\\curiculum_learning\\DirectionalAgent\\DirectionalAgent-1905151.onnx",
+                "reward": -0.5042632080925008,
+                "creation_time": 1749388996.029978,
+                "auxillary_file_paths": [
+                    "results\\curiculum_learning\\DirectionalAgent\\DirectionalAgent-1905151.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1905151,
+            "file_path": "results\\curiculum_learning\\DirectionalAgent.onnx",
+            "reward": -0.5042632080925008,
+            "creation_time": 1749388996.029978,
+            "auxillary_file_paths": [
+                "results\\curiculum_learning\\DirectionalAgent\\DirectionalAgent-1905151.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.28.0",
+        "torch_version": "1.10.2+cpu"
+    }
+}

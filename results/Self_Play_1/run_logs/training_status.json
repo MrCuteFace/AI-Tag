@@ -1,0 +1,30 @@
+{
+    "DirectionalAgent": {
+        "elo": 1197.0179263338605,
+        "checkpoints": [
+            {
+                "steps": 150935,
+                "file_path": "results\\Self_Play_1\\DirectionalAgent\\DirectionalAgent-150935.onnx",
+                "reward": null,
+                "creation_time": 1749026118.894453,
+                "auxillary_file_paths": [
+                    "results\\Self_Play_1\\DirectionalAgent\\DirectionalAgent-150935.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 150935,
+            "file_path": "results\\Self_Play_1\\DirectionalAgent.onnx",
+            "reward": null,
+            "creation_time": 1749026118.894453,
+            "auxillary_file_paths": [
+                "results\\Self_Play_1\\DirectionalAgent\\DirectionalAgent-150935.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.28.0",
+        "torch_version": "1.10.2+cpu"
+    }
+}

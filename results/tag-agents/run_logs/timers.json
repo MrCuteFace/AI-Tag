@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1748433043",
+        "python_version": "3.7.9 (tags/v3.7.9:13c94747c7, Aug 17 2020, 18:58:18) [MSC v.1900 64 bit (AMD64)]",
+        "command_line_arguments": "D:\\Unity\\Unity Code\\Unity Project Tag\\My project\\venv_mlagents_37\\Scripts\\mlagents-learn config/DirectionalAgent.yaml --run-id=tag-agents --force",
+        "mlagents_version": "0.28.0",
+        "mlagents_envs_version": "0.28.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "1.10.2+cpu",
+        "numpy_version": "1.21.6",
+        "end_time_seconds": "1748433045"
+    },
+    "total": 1.9928549,
+    "count": 1,
+    "self": 0.007251499999999966,
+    "children": {
+        "run_training.setup": {
+            "total": 0.09750690000000017,
+            "count": 1,
+            "self": 0.09750690000000017
+        },
+        "TrainerController.start_learning": {
+            "total": 1.8880964999999998,
+            "count": 1,
+            "self": 0.0001155999999995494,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 1.8879674000000002,
+                    "count": 1,
+                    "self": 1.8879674000000002
+                },
+                "TrainerController._save_models": {
+                    "total": 1.3500000000110646e-05,
+                    "count": 1,
+                    "self": 1.3500000000110646e-05
+                }
+            }
+        }
+    }
+}

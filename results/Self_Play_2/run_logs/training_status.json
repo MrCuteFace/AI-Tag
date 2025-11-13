@@ -1,0 +1,66 @@
+{
+    "DirectionalAgent": {
+        "elo": 502.3555061617156,
+        "checkpoints": [
+            {
+                "steps": 2499967,
+                "file_path": "results\\Self_Play_2\\DirectionalAgent\\DirectionalAgent-2499967.onnx",
+                "reward": -2.0921050469930234,
+                "creation_time": 1749040299.2633946,
+                "auxillary_file_paths": [
+                    "results\\Self_Play_2\\DirectionalAgent\\DirectionalAgent-2499967.pt"
+                ]
+            },
+            {
+                "steps": 2999946,
+                "file_path": "results\\Self_Play_2\\DirectionalAgent\\DirectionalAgent-2999946.onnx",
+                "reward": -1.8474998278543353,
+                "creation_time": 1749042244.564704,
+                "auxillary_file_paths": [
+                    "results\\Self_Play_2\\DirectionalAgent\\DirectionalAgent-2999946.pt"
+                ]
+            },
+            {
+                "steps": 3000010,
+                "file_path": "results\\Self_Play_2\\DirectionalAgent\\DirectionalAgent-3000010.onnx",
+                "reward": -1.8474998278543353,
+                "creation_time": 1749042244.600922,
+                "auxillary_file_paths": [
+                    "results\\Self_Play_2\\DirectionalAgent\\DirectionalAgent-3000010.pt"
+                ]
+            },
+            {
+                "steps": 3100014,
+                "file_path": "results\\Self_Play_2\\DirectionalAgent\\DirectionalAgent-3100014.onnx",
+                "reward": -27.749996811151505,
+                "creation_time": 1749042881.6553226,
+                "auxillary_file_paths": [
+                    "results\\Self_Play_2\\DirectionalAgent\\DirectionalAgent-3100014.pt"
+                ]
+            },
+            {
+                "steps": 3102285,
+                "file_path": "results\\Self_Play_2\\DirectionalAgent\\DirectionalAgent-3102285.onnx",
+                "reward": -1.6892855639702506,
+                "creation_time": 1749044380.8650544,
+                "auxillary_file_paths": [
+                    "results\\Self_Play_2\\DirectionalAgent\\DirectionalAgent-3102285.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3102285,
+            "file_path": "results\\Self_Play_2\\DirectionalAgent.onnx",
+            "reward": -1.6892855639702506,
+            "creation_time": 1749044380.8650544,
+            "auxillary_file_paths": [
+                "results\\Self_Play_2\\DirectionalAgent\\DirectionalAgent-3102285.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.28.0",
+        "torch_version": "1.10.2+cpu"
+    }
+}

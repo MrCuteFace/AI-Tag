@@ -1,0 +1,66 @@
+{
+    "DirectionalAgent": {
+        "elo": 1187.3037319501084,
+        "checkpoints": [
+            {
+                "steps": 851901,
+                "file_path": "results\\tag-SelfPlay_TagGame\\DirectionalAgent\\DirectionalAgent-851901.onnx",
+                "reward": -28.354996770620346,
+                "creation_time": 1749023358.0012455,
+                "auxillary_file_paths": [
+                    "results\\tag-SelfPlay_TagGame\\DirectionalAgent\\DirectionalAgent-851901.pt"
+                ]
+            },
+            {
+                "steps": 856280,
+                "file_path": "results\\tag-SelfPlay_TagGame\\DirectionalAgent\\DirectionalAgent-856280.onnx",
+                "reward": -33.40999621152878,
+                "creation_time": 1749023805.210918,
+                "auxillary_file_paths": [
+                    "results\\tag-SelfPlay_TagGame\\DirectionalAgent\\DirectionalAgent-856280.pt"
+                ]
+            },
+            {
+                "steps": 872979,
+                "file_path": "results\\tag-SelfPlay_TagGame\\DirectionalAgent\\DirectionalAgent-872979.onnx",
+                "reward": -21.75999740511179,
+                "creation_time": 1749024319.0318594,
+                "auxillary_file_paths": [
+                    "results\\tag-SelfPlay_TagGame\\DirectionalAgent\\DirectionalAgent-872979.pt"
+                ]
+            },
+            {
+                "steps": 999939,
+                "file_path": "results\\tag-SelfPlay_TagGame\\DirectionalAgent\\DirectionalAgent-999939.onnx",
+                "reward": -33.089996218681335,
+                "creation_time": 1749024806.3678188,
+                "auxillary_file_paths": [
+                    "results\\tag-SelfPlay_TagGame\\DirectionalAgent\\DirectionalAgent-999939.pt"
+                ]
+            },
+            {
+                "steps": 1000003,
+                "file_path": "results\\tag-SelfPlay_TagGame\\DirectionalAgent\\DirectionalAgent-1000003.onnx",
+                "reward": -33.089996218681335,
+                "creation_time": 1749024806.4113526,
+                "auxillary_file_paths": [
+                    "results\\tag-SelfPlay_TagGame\\DirectionalAgent\\DirectionalAgent-1000003.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1000003,
+            "file_path": "results\\tag-SelfPlay_TagGame\\DirectionalAgent.onnx",
+            "reward": -33.089996218681335,
+            "creation_time": 1749024806.4113526,
+            "auxillary_file_paths": [
+                "results\\tag-SelfPlay_TagGame\\DirectionalAgent\\DirectionalAgent-1000003.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.28.0",
+        "torch_version": "1.10.2+cpu"
+    }
+}
